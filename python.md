@@ -60,5 +60,6 @@ os.rmdir(newpath)
 os.rename('test.txt', 'test.py')
 # 删掉文件:
 os.remove('test.py')
-
+# 文件大小
+os.path.getsize(url)
 ```
