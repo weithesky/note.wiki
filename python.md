@@ -39,3 +39,26 @@ python内置方法简化后，不需要手动关闭了
 with open('/path/to/file', 'r') as f:
     print(f.read())
 ```
+##shutil模块可是看成os模块的扩展
+### 创建和删除文件夹
+```python
+#引入模块
+import os
+#获取当前绝对路径
+path = os.path.abspath('.')
+#使用路径拼接，避免不同系统下'/'的区别
+newpath = os.path.join(path, 'python')
+#拆除路径，以下结果为('/Users/michael/testdir', 'file.txt')
+os.path.split('/Users/michael/testdir/file.txt')
+#得到文件扩展名，以下结果为('/path/to/file', '.txt')
+os.path.splitext('/path/to/file.txt')
+#新建文件夹
+os.mkdir(newpath)
+#删除文件夹
+os.rmdir(newpath)
+# 对文件重命名:
+os.rename('test.txt', 'test.py')
+# 删掉文件:
+os.remove('test.py')
+
+```
